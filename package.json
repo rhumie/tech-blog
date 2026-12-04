@@ -9,7 +9,7 @@
     "dev": "docsify serve docs --host 0.0.0.0"
   },
   "devDependencies": {
-    "@textlint-ja/textlint-rule-preset-ai-writing": "1.7.0",
+    "@textlint-ja/textlint-rule-preset-ai-writing": "1.7.2",
     "docsify-cli": "5.0.0",
     "markdownlint-cli2": "0.24.0",
     "markdownlint-cli2-formatter-pretty": "0.0.10",
