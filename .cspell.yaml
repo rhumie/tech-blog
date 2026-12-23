@@ -16,11 +16,17 @@ words:
   - bpmndi
   - bpmnlint
   - bpmnlintrc
+  - cbom
+  - CBOMkit
+  - cdxgen
   - Chollet
   - Cialdini
   - Classmethod
   - coji
+  - cryptoscan
+  - CRYPTREC
   - Csikszentmihalyi
+  - csnp
   - Cura
   - danvega
   - databind
@@ -67,6 +73,7 @@ words:
   - Osmani
   - pborman
   - pprof
+  - PQCA
   - Pramod
   - println
   - Reis
