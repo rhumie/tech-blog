@@ -1,0 +1,7 @@
+{
+  "name": "cbom-example",
+  "private": true,
+  "devDependencies": {
+    "@cdxgen/cdxgen": "13.11.0"
+  }
+}
